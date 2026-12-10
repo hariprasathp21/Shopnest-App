@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>ShopNest</h1>
+    <div class="cart-info">
+      🛒 Cart: <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- Left side: search, filters and products -->
+    <section class="shop">
+      <input type="text" id="search-input" placeholder="Search products...">
+
+      <div id="filter-buttons">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Electronics">Electronics</button>
+        <button class="filter-btn" data-category="Clothing">Clothing</button>
+        <button class="filter-btn" data-category="Footwear">Footwear</button>
+        <button class="filter-btn" data-category="Books">Books</button>
+      </div>
+
+      <p id="message"></p>
+
+      <!-- Products are added here using JavaScript -->
+      <div id="product-list"></div>
+    </section>
+
+    <!-- Right side: cart -->
+    <aside class="cart">
+      <h2>Your Cart</h2>
+      <div id="cart-items"></div>
+      <h3>Total: ₹<span id="cart-total">0</span></h3>
+      <button id="clear-cart-btn">Clear Cart</button>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
